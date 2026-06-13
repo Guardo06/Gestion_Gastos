@@ -1,0 +1,1 @@
+console.log("¡Archivos de JavaScript cargados correctamente!");
